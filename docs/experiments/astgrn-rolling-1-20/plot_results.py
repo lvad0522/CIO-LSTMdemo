@@ -214,8 +214,10 @@ def main():
     ranges = plot_deltas(scores, seeds, years, folder / "paired_changes.png")
     manifest = {
         "run": "cio_raincast_rolling_1_20_20261129",
-        "input_sha256": {name: hashlib.sha256((folder / name).read_bytes()).hexdigest()
-                         for name in ("metrics.csv", "paired_improvement.csv", "run_manifest.json")},
+        "input_sha256_lf": {
+            name: hashlib.sha256((folder / name).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+            for name in ("metrics.csv", "paired_improvement.csv", "run_manifest.json")
+        },
         "test_years": years, "seeds": seeds, "leads_days": LEADS.tolist(), "paired_color_limits": ranges,
         "reference_in_absolute_figure": "training climatology",
         "model_colors": dict(zip(GROUPS, COLORS)),
@@ -224,7 +226,8 @@ def main():
         "matplotlib": matplotlib.__version__, "numpy": np.__version__,
         "files": ["scores_by_lead.png", "mean_scores_by_lead.png", "paired_changes.png"],
     }
-    (folder / "figure_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    (folder / "figure_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n",
+                                                 encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

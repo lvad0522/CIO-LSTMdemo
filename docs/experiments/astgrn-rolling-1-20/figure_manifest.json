@@ -1,9 +1,9 @@
 {
   "run": "cio_raincast_rolling_1_20_20261129",
-  "input_sha256": {
+  "input_sha256_lf": {
     "metrics.csv": "bbef7bc3ef553e68fb80f8d00c4c1ab32b19576b7652e43d62c65ff0fdbd56c5",
     "paired_improvement.csv": "62aab65bb47f50f0f66027b9f9969464ad1fa8ed3a8dc944626ceeaab4eaf847",
-    "run_manifest.json": "abe5af3763f601024341f9817170bc16dd96a23dfcf079bd1086038e412c68ac"
+    "run_manifest.json": "1f0a6877ed1c0644effade4a5d1324fc2fef551c7e4b3ed280c491f9b1f88ef5"
   },
   "test_years": [
     2018,
