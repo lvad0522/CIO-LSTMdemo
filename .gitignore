@@ -11,6 +11,11 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/docs/
+/docs/*
+!/docs/experiments/
+/docs/experiments/*
+!/docs/experiments/astgrn-rolling-1-20/
 !/.harness/
 .harness/*
 !/.harness/memory/

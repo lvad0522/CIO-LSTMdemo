@@ -2,6 +2,8 @@
 
 网页端复现 CIO+LSTM 降水预测系统（东亚/印度季风季节内尺度技巧性预测演示）。
 
+The [ASTGRN rolling-lead experiment](docs/experiments/astgrn-rolling-1-20/README.md) documents the historical 1–20-day evaluation, including the protocol, figures, and scores.
+
 ## 目录结构
 
 | 目录 | 说明 |

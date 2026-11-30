@@ -1,0 +1,103 @@
+{
+  "run_id": "cio_raincast_rolling_1_20_20261129",
+  "scored_at": "2026-11-30T01:00:18+08:00",
+  "completed_seed_tile_jobs": 48,
+  "protocol": {
+    "issue_days_per_year": 139,
+    "target_days_per_lead": 112,
+    "leads": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "rain_period_end_check": "passed",
+    "future_input_and_scaling_perturbation": "passed",
+    "min_cio_days_per_issue": 2,
+    "train": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014
+    ],
+    "validation": [
+      2015,
+      2016,
+      2017
+    ],
+    "test": [
+      2018,
+      2019
+    ],
+    "trmm": "final retrospective product, assumed available once the observation ends",
+    "cio": "dated archived CESM U850, shared static EOF asset with 1982\u20132017 PC coverage; original EOF fitting provenance incomplete; historical release not verified",
+    "climate_and_scaling": "train years only, fixed for validation/test"
+  },
+  "configuration": {
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "tile_size": 512,
+    "batch": 32,
+    "epochs": 12,
+    "memory_mib": 7800,
+    "reserve_mib": 1600,
+    "workers_per_gpu": 2
+  },
+  "groups": {
+    "experimental": "Historical rainfall + CIO",
+    "control_rainfall": "Historical rainfall only",
+    "control_cio": "CIO only"
+  },
+  "training_input_sha256": {
+    "rain": "f40960860fa000f016cf9d566ef23f5c8723e734a1e51b6f265c189099bfbd79",
+    "wind": "9295c6104f8a9af23d967bae3115dc766f1f5a026dcb089ce1e18326f2e1165b"
+  },
+  "lab_code_sha256": {
+    "score.py": "c70afcd4ea3eb98dd2b5ad63571d2a40f59e31023f5deeae20573f8ae7275955",
+    "prepare.py": "e049cf55af936908252280696b1786c5a4060a7a490cb327392b077eb1ad2b18",
+    "launch.py": "284670867b63af761d69b4e89e2b5a23b958c1d33011094c5a923ba61d9997e6",
+    "train.py": "b81850dfd59f0a131ff6d6baa033b6cf09baf795d57bff8914de321d979665e0",
+    "replay.py": "4e5a5a5610128b08fc201e7a36f681485e033c83a2769ca6b8b650b429a190bb",
+    "vendor/astgrn/model/GCN.py": "7b116b09fe78e3ddaff5b51083c5e63554b430f207216b19a0b76c7a6daf438e",
+    "vendor/astgrn/model/AGCRN.py": "409c4cee86bebe604df327f710ae4b7933277939afa8fbc5a4a237b93cf1c18a",
+    "vendor/astgrn/model/AGCN.py": "3161d4c86c152e4fbc512f411142fe0e8f7f39648646ca34e681f9a1036cf809",
+    "vendor/astgrn/model/AGCRNCell.py": "748b9540a25be90989df8f74572d7b0a81805488bdf21addf74fcebf3d026afa"
+  },
+  "archived_result_sha256": {
+    "metrics.csv": "b15a55f9f9a4bccb28b6abe3a50763d0c18d32741efcd7eaed952b194b8f5868",
+    "paired_improvement.csv": "dc31c66904b706bc223c4e311b27a0cb476c3fb3b9b8a17ea4f1e43104cd6593",
+    "protocol.json": "20103db56f4144fd4cac5c3e3032e8b0d1011007bd482d42fa7444e302d8914f",
+    "configuration.json": "680ac03d21f25d8d1c1ba4d39f2d74b829422a90df68cd381db78b91ab94f08d"
+  },
+  "reported_table_transform": "Renamed group identifiers and their column headers. Numeric fields retained verbatim."
+}

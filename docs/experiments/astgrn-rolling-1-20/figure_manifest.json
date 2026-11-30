@@ -1,0 +1,68 @@
+{
+  "run": "cio_raincast_rolling_1_20_20261129",
+  "input_sha256": {
+    "metrics.csv": "bbef7bc3ef553e68fb80f8d00c4c1ab32b19576b7652e43d62c65ff0fdbd56c5",
+    "paired_improvement.csv": "62aab65bb47f50f0f66027b9f9969464ad1fa8ed3a8dc944626ceeaab4eaf847",
+    "run_manifest.json": "abe5af3763f601024341f9817170bc16dd96a23dfcf079bd1086038e412c68ac"
+  },
+  "test_years": [
+    2018,
+    2019
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "leads_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "paired_color_limits": {
+    "mean_grid_time_r": [
+      -0.14942805425724784,
+      0.14942805425724784
+    ],
+    "rmse_mm": [
+      -0.3818801701431145,
+      0.3818801701431145
+    ],
+    "mae_mm": [
+      -0.8613701881134075,
+      0.8613701881134075
+    ]
+  },
+  "reference_in_absolute_figure": "training climatology",
+  "model_colors": {
+    "experimental": "#D55E00",
+    "control_rainfall": "#0072B2",
+    "control_cio": "#00845F"
+  },
+  "mean_scores_aggregation": "equal-weight arithmetic mean across seeds per test year, region, and lead",
+  "scope": "historical replay of archived data",
+  "matplotlib": "3.10.6",
+  "numpy": "2.3.5",
+  "files": [
+    "scores_by_lead.png",
+    "mean_scores_by_lead.png",
+    "paired_changes.png"
+  ]
+}
